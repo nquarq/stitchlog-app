@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StitchLog — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 24px 20px 64px;
+    line-height: 1.6; color: #2a2a2a; background: #fdfcfa;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e4e2de; background: #1c1b19; }
+    .lang-switch a { background: #2e2c29; color: #e4e2de; }
+    .lang-switch a.active { background: #7a5c46; color: #fff; }
+    hr { border-color: #3a3833; }
+  }
+  h1 { font-size: 1.5em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  .muted { opacity: 0.7; font-size: 0.9em; }
+  .lang-switch { margin: 16px 0 8px; }
+  .lang-switch a {
+    display: inline-block; padding: 6px 14px; margin-right: 8px;
+    border-radius: 16px; background: #efe9e2; color: #2a2a2a;
+    text-decoration: none; font-size: 0.9em;
+  }
+  .lang-switch a.active { background: #7a5c46; color: #fff; }
+  hr { border: none; border-top: 1px solid #ddd6cc; margin: 40px 0; }
+  ul { padding-left: 1.2em; }
+  a { color: #8a6a50; }
+</style>
+</head>
+<body>
+
+<!-- ======================= ENGLISH ======================= -->
+<section id="en" lang="en">
+
+<h1>StitchLog Privacy Policy</h1>
+<p class="muted">Effective date: July 12, 2026 · Developer: Nquarq</p>
+
+<p>StitchLog is a mobile app for tracking your knitting and crochet projects. Our
+core principle is simple: <strong>your data stays on your device.</strong> StitchLog
+does not require an account, and we as the developer do not collect, store, or share
+your personal data.</p>
+
+<h2>1. Data stored on your device</h2>
+<p>Everything you create in the app lives only in your phone's storage:</p>
+<ul>
+  <li>Projects, counters, notes, and time-tracking records</li>
+  <li>Yarn stash and needle/hook inventory</li>
+  <li>Progress photos and imported pattern files (PDFs)</li>
+  <li>App settings</li>
+</ul>
+<p>None of this is transmitted to us or to any third party. Deleting the app deletes
+this data from your device. If you use the export (backup) feature, you fully control
+where the resulting file is saved and who it is shared with.</p>
+
+<h2>2. Voice counter</h2>
+<p>The voice-counting feature runs speech recognition <strong>entirely on your
+device</strong> (offline). Your audio is never sent to any server and is not stored.
+The microphone is used only while you have this feature turned on.</p>
+
+<h2>3. Purchases (Google Play &amp; RevenueCat)</h2>
+<p>Premium subscription payments are processed by Google Play; your payment details
+never reach us. To validate your subscription status we use
+<a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat</a>. For this
+purpose RevenueCat processes a randomly generated anonymous app user ID and your
+purchase history (product, date, renewal state); it does not receive your name,
+email, or payment details. See the
+<a href="https://policies.google.com/privacy" rel="noopener">Google Privacy
+Policy</a> and RevenueCat's privacy policy for details.</p>
+
+<h2>4. Ravelry connection (optional)</h2>
+<p>If you choose to link your Ravelry account, the app connects directly from your
+device to the Ravelry API to access your pattern library. Your access token is stored
+only on your device. Data shared with Ravelry is governed by the
+<a href="https://www.ravelry.com/about/privacy" rel="noopener">Ravelry Privacy
+Policy</a>. You can disconnect at any time in the app settings.</p>
+
+<h2>5. Notifications and home-screen widget</h2>
+<p>Reminder notifications are scheduled locally on your device; the home-screen
+widget displays only on-device counter data. Neither uses an internet connection.</p>
+
+<h2>6. What we do not collect</h2>
+<ul>
+  <li>No account, registration, or email required</li>
+  <li>No location data</li>
+  <li>No ads and no advertising ID</li>
+  <li>No analytics or tracking</li>
+</ul>
+
+<h2>7. Children's privacy</h2>
+<p>StitchLog is not directed at children under 13 and does not knowingly collect data
+from them (we collect data from no one).</p>
+
+<h2>8. Your rights</h2>
+<p>Because your data lives on your device, you are its sole owner and controller: you
+can view, export, or delete it in the app at any time. For questions under GDPR or
+other privacy laws, contact us.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes (for example, if a new feature requires data processing),
+we will update this page and its effective date, and announce significant changes in
+the app.</p>
+
+<h2>10. Contact</h2>
+<p>Questions: <a href="mailto:nquarq@gmail.com">nquarq@gmail.com</a></p>
+
+</section>
+
+<script>
+  // Tiny language toggle: hide the other section when a language is picked.
+  const links = document.querySelectorAll('.lang-switch a');
+  const sections = { tr: document.getElementById('tr'), en: document.getElementById('en') };
+  function show(lang) {
+    for (const key in sections) sections[key].style.display = key === lang ? '' : 'none';
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + lang));
+    document.documentElement.lang = lang;
+  }
+  links.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    show(a.getAttribute('href').slice(1));
+  }));
+  show(/^tr/i.test(navigator.language) ? 'tr' : 'en');
+</script>
+
+</body>
+</html>
